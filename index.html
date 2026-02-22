@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luna Aesthetics — Lead Response Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="badge">DEMO MED SPA</p>
+      <h1>Luna Aesthetics</h1>
+      <p class="sub">Botox • Fillers • Skin Tightening • Laser Treatments</p>
+      <button id="bookNow" class="primary">Book Free Consultation</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" id="lead-form-section">
+      <h2>1) Landing Form (Lead Intake)</h2>
+      <p class="muted">This simulates a website or Instagram ad form.</p>
+      <form id="leadForm" class="grid">
+        <label>
+          Full name
+          <input required name="name" type="text" placeholder="Jane Doe" />
+        </label>
+        <label>
+          Phone number
+          <input required name="phone" type="tel" placeholder="(904) 555-1234" />
+        </label>
+        <label>
+          Interested service
+          <select required name="service">
+            <option value="">Select service</option>
+            <option>Botox</option>
+            <option>Lip Filler</option>
+            <option>Skin Tightening</option>
+            <option>Laser Hair Removal</option>
+            <option>Hydrafacial</option>
+          </select>
+        </label>
+        <label>
+          Preferred time
+          <select required name="time">
+            <option value="">Choose time</option>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+          </select>
+        </label>
+        <label class="full">
+          Notes
+          <textarea name="notes" rows="3" placeholder="Any concerns or goals?"></textarea>
+        </label>
+        <button type="submit" class="primary full">Submit Lead</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>2) Instant SMS Auto-Reply</h2>
+      <p class="muted">Generated instantly when form is submitted.</p>
+      <pre id="smsReply" class="sms">No lead submitted yet.</pre>
+    </section>
+
+    <section class="card two-col">
+      <div>
+        <h2>3) Missed-Call Text-Back Template</h2>
+        <pre class="sms">Hi {{name}}, this is Luna Aesthetics 💫
+Sorry we missed your call! Want to book a free consultation for {{service}}?
+Reply 1 for today, 2 for tomorrow, or ask any question here.</pre>
+      </div>
+      <div>
+        <h2>4) Front Desk Notification</h2>
+        <pre id="staffNotice" class="sms">No lead submitted yet.</pre>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>5) Lead Tracker</h2>
+      <p class="muted">Acts like your Google Sheet/CRM view.</p>
+      <div class="actions">
+        <button id="clearLeads" class="danger">Clear Leads</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Name</th>
+              <th>Phone</th>
+              <th>Service</th>
+              <th>Preferred</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="leadTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Sales Demo Script (Use on Calls)</h2>
+      <ol>
+        <li>Lead submits form or calls after hours.</li>
+        <li>They get instant text response in under 60 seconds.</li>
+        <li>Front desk receives structured notification.</li>
+        <li>Lead appears in tracker for follow-up.</li>
+        <li>Result: fewer missed leads and more booked consults.</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
